@@ -38,7 +38,7 @@
 </template>
 
 <script setup>
-import { computed, ref, watch } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import { filter } from 'lodash'
 import { useSwipeCards } from '@/composables/useSwipeCards'
 import { useTheme } from '@/composables/useTheme'
@@ -72,6 +72,12 @@ function getThumbnailUrl(thumbnail) {
   const key = `/src/${thumbnail}`
   return thumbnails[key] || ''
 }
+
+onMounted(() => {
+  featuredProjects.value.forEach(project => {
+    new Image().src = getThumbnailUrl(project.thumbnail)
+  })
+})
 
 const cardTilts = ref([
   { rotation: 0, xOffset: 0 },
