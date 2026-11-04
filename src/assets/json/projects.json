@@ -1,22 +1,22 @@
 [
   {
     "title": "Trotsky: type-safe library to build automation on Bluesky",
-    "thumbnail": "assets/images/thumbnails/trotsky.png",
+    "thumbnail": "assets/images/thumbnails/trotsky.jpg",
     "url": "https://trotsky.pirhoo.com/",
     "color": "#c42a2a",
     "year": "2025",
-    "width": 1920,
-    "height": 1019,
+    "width": 1200,
+    "height": 637,
     "featured": true
   },
   {
     "title": "Byesky: clean-up your Bluesky account",
-    "thumbnail": "assets/images/thumbnails/byesky.png",
+    "thumbnail": "assets/images/thumbnails/byesky.jpg",
     "url": "https://byesky.pirhoo.com/",
     "color": "#ffdc5d",
     "year": "2025",
-    "width": 1421,
-    "height": 503,
+    "width": 1200,
+    "height": 425,
     "featured": true
   },
   {
@@ -31,32 +31,32 @@
   },
   {
     "title": "Out d'or 2023",
-    "thumbnail": "assets/images/thumbnails/outdor2023.png",
+    "thumbnail": "assets/images/thumbnails/outdor2023.jpg",
     "url": "https://2023.outdor.fr/",
     "color": "#e26bc2",
     "year": "2023",
-    "width": 3200,
-    "height": 1800,
+    "width": 1200,
+    "height": 675,
     "featured": true
   },
   {
     "title": "Politiyacht",
-    "thumbnail": "assets/images/thumbnails/politiyacht.png",
+    "thumbnail": "assets/images/thumbnails/politiyacht.jpg",
     "url": "https://www.instagram.com/politiyacht/",
     "color": "#f9c104",
     "year": "2022",
-    "width": 3200,
-    "height": 1800,
+    "width": 1200,
+    "height": 675,
     "featured": true
   },
   {
     "title": "Étude : Transidentités dans les médias",
-    "thumbnail": "assets/images/thumbnails/transidentites.png",
+    "thumbnail": "assets/images/thumbnails/transidentites.jpg",
     "url": "https://transidentites.ajlgbt.info/",
     "color": "#ebc0ae",
     "year": "2023",
-    "width": 3200,
-    "height": 1800,
+    "width": 1200,
+    "height": 675,
     "featured": true
   },
   {
@@ -81,12 +81,12 @@
   },
   {
     "title": "Prophecies: fact checking platform for teams",
-    "thumbnail": "assets/images/thumbnails/prophecies.png",
+    "thumbnail": "assets/images/thumbnails/prophecies.jpg",
     "url": "https://github.com/icij/prophecies/",
     "color": "#fc6464",
     "year": "2021",
-    "width": 1456,
-    "height": 2893,
+    "width": 1200,
+    "height": 2384,
     "featured": true
   },
   {
@@ -111,12 +111,12 @@
   },
   {
     "title": "Offshore Leaks Database",
-    "thumbnail": "assets/images/thumbnails/offshoreleaksicijorg.png",
+    "thumbnail": "assets/images/thumbnails/offshoreleaksicijorg.jpg",
     "url": "https://offshoreleaks.icij.org/",
     "color": "#fb0404",
     "year": "2022",
-    "width": 3200,
-    "height": 1800,
+    "width": 1200,
+    "height": 675,
     "featured": true
   },
   {
@@ -131,12 +131,12 @@
   },
   {
     "title": "Datashare",
-    "thumbnail": "assets/images/thumbnails/datashareicijorg.png",
+    "thumbnail": "assets/images/thumbnails/datashareicijorg.jpg",
     "url": "https://datashare.icij.org/",
     "color": "#ec3f6d",
     "year": "2025",
-    "width": 3200,
-    "height": 1800,
+    "width": 1200,
+    "height": 675,
     "featured": true
   },
   {
@@ -191,12 +191,12 @@
   },
   {
     "title": "The Good, The Bad and The Accountant",
-    "thumbnail": "assets/images/thumbnails/jplusplusgithubiothe-accountant.png",
+    "thumbnail": "assets/images/thumbnails/jplusplusgithubiothe-accountant.jpg",
     "url": "https://jplusplus.github.io/the-accountant/",
     "color": "#63bdcf",
     "year": "2017",
-    "width": 3200,
-    "height": 1800,
+    "width": 1200,
+    "height": 675,
     "featured": true
   },
   {
@@ -241,12 +241,12 @@
   },
   {
     "title": "OKF: Farm Compass",
-    "thumbnail": "assets/images/thumbnails/jplusplusgithubiookf-farmcompassen_be.png",
+    "thumbnail": "assets/images/thumbnails/jplusplusgithubiookf-farmcompassen_be.jpg",
     "url": "https://jplusplus.github.io/okf-farmcompass/#!/en_BE",
     "color": "#f48154",
     "year": "2017",
-    "width": 3200,
-    "height": 1800,
+    "width": 1200,
+    "height": 675,
     "featured": true
   },
   {
@@ -521,12 +521,12 @@
   },
   {
     "title": "France Télévision: Jeu d'Influences",
-    "thumbnail": "assets/images/thumbnails/ftv-spin.png",
+    "thumbnail": "assets/images/thumbnails/ftv-spin.jpg",
     "url": "https://jeudinfluences.thepixelhunt.com/",
     "color": "#440000",
     "year": "2014",
-    "width": 3200,
-    "height": 1800,
+    "width": 1200,
+    "height": 675,
     "featured": true
   },
   {
