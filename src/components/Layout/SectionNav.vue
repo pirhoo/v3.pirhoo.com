@@ -2,6 +2,7 @@
   <nav class="section-nav" aria-label="Section navigation">
     <layout-section-nav-patterns :sections="sections" />
     <div class="section-nav__band">
+      <layout-logo class="section-nav__logo" :color="sectionColors[activeSection]" />
       <div class="section-nav__track">
         <layout-section-nav-item
           v-for="section in sections"
@@ -21,6 +22,8 @@
 <script setup>
 import { useTheme } from '@/composables/useTheme'
 import { useSectionNavigation } from '@/composables/useSectionNavigation'
+import { sectionColors } from '@/composables/useSection'
+import LayoutLogo from './Logo.vue'
 import LayoutSectionNavPatterns from './SectionNav/Patterns.vue'
 import LayoutSectionNavItem from './SectionNav/Item.vue'
 import LayoutSectionNavThemeToggle from './SectionNav/ThemeToggle.vue'
@@ -57,6 +60,14 @@ const { sections, activeSection, scrollToSection } = useSectionNavigation({
     background: var(--bs-body-bg);
     border-right: 1px dashed var(--border-dashed);
     position: relative;
+  }
+
+  &__logo {
+    position: absolute;
+    top: $space-5;
+    left: 50%;
+    width: 28px;
+    transform: translateX(-50%);
   }
 
   &__track {

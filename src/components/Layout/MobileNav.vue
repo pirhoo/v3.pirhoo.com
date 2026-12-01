@@ -16,6 +16,7 @@
       aria-labelledby="mobileNavLabel"
     >
       <div class="offcanvas-header">
+        <layout-logo class="mobile-nav__logo" :color="sectionColors[activeSection]" />
         <span id="mobileNavLabel" class="text-label">Navigation</span>
         <button
           type="button"
@@ -87,11 +88,13 @@ import { ref, onMounted, onUnmounted } from 'vue'
 import Offcanvas from 'bootstrap/js/dist/offcanvas'
 import { useTheme } from '@/composables/useTheme'
 import { useSectionNavigation } from '@/composables/useSectionNavigation'
+import { sectionColors } from '@/composables/useSection'
 import { Duration } from '@/enums'
 import IconSun from '~icons/ph/sun-fill'
 import IconMoon from '~icons/ph/moon-fill'
 import IconList from '~icons/ph/list-bold'
 import IconX from '~icons/ph/x-bold'
+import LayoutLogo from './Logo.vue'
 
 const { theme, cycleTheme } = useTheme()
 
@@ -183,6 +186,11 @@ onUnmounted(() => {
       display: flex;
       flex-direction: column;
     }
+  }
+
+  &__logo {
+    width: 24px;
+    margin-right: $space-3;
   }
 
   &__close {
